@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-anti-pattern — CLI over the AntiPattern entity store.
 //!
 //! Commands per entity (pattern (Pattern), detection (Detection)):

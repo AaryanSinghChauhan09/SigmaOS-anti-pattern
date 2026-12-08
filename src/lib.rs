@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-anti-pattern: Anti-pattern detection model.
 //!
 //! Real implementation: patterns, detections, validation.
