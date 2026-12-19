@@ -1,6 +1,6 @@
 ---
 name: sigmaos-anti-pattern-maintenance
-description: Maintain SigmaOS-anti-pattern (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-anti-pattern (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-anti-pattern Maintenance & Parity Skill
