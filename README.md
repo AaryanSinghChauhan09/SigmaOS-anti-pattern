@@ -1,6 +1,6 @@
 # SigmaOS-anti-pattern
 
-No GitHub description is set; component scope remains unclassified.
+Anti-pattern detection model.
 
 - **Category:** Documentation
 - **Engine:** documentation
