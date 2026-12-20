@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Anti-pattern detection model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-anti-pattern` · Version `0.1.0` · Kind `documentation` · Category `Documentation`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
