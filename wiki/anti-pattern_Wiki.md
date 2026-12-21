@@ -1,6 +1,6 @@
 # SigmaOS-anti-pattern Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Anti-pattern detection model
 
 ## Component contract
 
