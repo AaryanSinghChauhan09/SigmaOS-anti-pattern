@@ -7,7 +7,7 @@ description = "Anti-pattern detection model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-anti-pattern"]
 depends_on = []
 
 [maturity]
