@@ -4,7 +4,7 @@ Anti-pattern detection model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-anti-pattern`
 - **Maturity:** Implemented
 - **Language:** rust
 
